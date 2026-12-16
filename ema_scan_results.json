@@ -1,10 +1,21 @@
 {
-  "lastUpdate": "2026-12-15T05:45:43.177043Z",
+  "lastUpdate": "2026-12-16T03:58:27.263515Z",
   "source": "Yahoo Finance (Free API)",
   "totalScanned": 201,
   "successful": 184,
   "failed": 17,
   "data": [
+    {
+      "symbol": "GOOG",
+      "type": "stock",
+      "name": "GOOG",
+      "index": "NASDAQ",
+      "currentPrice": 263.0400085449219,
+      "ema50": 295.9273846632922,
+      "ema200": 320.97945376786475,
+      "ema50Distance": -11.113326384372888,
+      "ema200Distance": -18.050826787450767
+    },
     {
       "symbol": "GOOGL",
       "type": "stock",
@@ -17,37 +28,15 @@
       "ema200Distance": -17.543154193661778
     },
     {
-      "symbol": "COST",
+      "symbol": "MSFT",
       "type": "stock",
-      "name": "COST",
+      "name": "MSFT",
       "index": "NASDAQ",
-      "currentPrice": 1036.56005859375,
-      "ema50": 1043.2514124176887,
-      "ema200": 996.8433636696881,
-      "ema50Distance": -0.6413941782673251,
-      "ema200Distance": 3.9842463090542646
-    },
-    {
-      "symbol": "AAPL",
-      "type": "stock",
-      "name": "AAPL",
-      "index": "NASDAQ",
-      "currentPrice": 332.6700134277344,
-      "ema50": 345.3168590224077,
-      "ema200": 316.88479146452,
-      "ema50Distance": -3.6623886914981654,
-      "ema200Distance": 4.981375688704131
-    },
-    {
-      "symbol": "AMZN",
-      "type": "stock",
-      "name": "AMZN",
-      "index": "NASDAQ",
-      "currentPrice": 253.27999877929688,
-      "ema50": 255.81906267622136,
-      "ema200": 246.98681123892504,
-      "ema50Distance": -0.9925233367530814,
-      "ema200Distance": 2.5479852583237967
+      "currentPrice": 428.19000244140625,
+      "ema50": 497.48690197889874,
+      "ema200": 462.52521909781217,
+      "ema50Distance": -13.929391761239126,
+      "ema200Distance": -7.423425845487769
     },
     {
       "symbol": "TSLA",
@@ -61,15 +50,26 @@
       "ema200Distance": -4.705703521105125
     },
     {
-      "symbol": "MSFT",
+      "symbol": "AMZN",
       "type": "stock",
-      "name": "MSFT",
+      "name": "AMZN",
       "index": "NASDAQ",
-      "currentPrice": 428.19000244140625,
-      "ema50": 497.48690197889874,
-      "ema200": 462.52521909781217,
-      "ema50Distance": -13.929391761239126,
-      "ema200Distance": -7.423425845487769
+      "currentPrice": 253.27999877929688,
+      "ema50": 255.81906267622136,
+      "ema200": 246.98681123892504,
+      "ema50Distance": -0.9925233367530814,
+      "ema200Distance": 2.5479852583237967
+    },
+    {
+      "symbol": "COST",
+      "type": "stock",
+      "name": "COST",
+      "index": "NASDAQ",
+      "currentPrice": 1036.56005859375,
+      "ema50": 1043.2514124176887,
+      "ema200": 996.8433636696881,
+      "ema50Distance": -0.6413941782673251,
+      "ema200Distance": 3.9842463090542646
     },
     {
       "symbol": "META",
@@ -94,15 +94,15 @@
       "ema200Distance": -36.22190749006664
     },
     {
-      "symbol": "GOOG",
+      "symbol": "AAPL",
       "type": "stock",
-      "name": "GOOG",
+      "name": "AAPL",
       "index": "NASDAQ",
-      "currentPrice": 263.0400085449219,
-      "ema50": 295.9273846632922,
-      "ema200": 320.97945376786475,
-      "ema50Distance": -11.113326384372888,
-      "ema200Distance": -18.050826787450767
+      "currentPrice": 332.6700134277344,
+      "ema50": 345.3168590224077,
+      "ema200": 316.88479146452,
+      "ema50Distance": -3.6623886914981654,
+      "ema200Distance": 4.981375688704131
     },
     {
       "symbol": "AVGO",
@@ -138,17 +138,6 @@
       "ema200Distance": -18.681851201810936
     },
     {
-      "symbol": "AMD",
-      "type": "stock",
-      "name": "AMD",
-      "index": "NASDAQ",
-      "currentPrice": 408.5,
-      "ema50": 497.3634705856052,
-      "ema200": 444.84609373971415,
-      "ema50Distance": -17.866907370775678,
-      "ema200Distance": -8.170487332857366
-    },
-    {
       "symbol": "ADBE",
       "type": "stock",
       "name": "ADBE",
@@ -160,6 +149,17 @@
       "ema200Distance": -15.966969033903892
     },
     {
+      "symbol": "CSCO",
+      "type": "stock",
+      "name": "CSCO",
+      "index": "NASDAQ",
+      "currentPrice": 119.01000213623047,
+      "ema50": 106.53969755504174,
+      "ema200": 103.26420077183965,
+      "ema50Distance": 11.704843234369216,
+      "ema200Distance": 15.248073627355982
+    },
+    {
       "symbol": "TMUS",
       "type": "stock",
       "name": "TMUS",
@@ -169,6 +169,17 @@
       "ema200": 179.50317179257107,
       "ema50Distance": -3.692831628101407,
       "ema200Distance": -12.151968755388634
+    },
+    {
+      "symbol": "AMD",
+      "type": "stock",
+      "name": "AMD",
+      "index": "NASDAQ",
+      "currentPrice": 408.5,
+      "ema50": 497.3634705856052,
+      "ema200": 444.84609373971415,
+      "ema50Distance": -17.866907370775678,
+      "ema200Distance": -8.170487332857366
     },
     {
       "symbol": "PEP",
@@ -193,28 +204,6 @@
       "ema200Distance": -0.44561451630278903
     },
     {
-      "symbol": "TXN",
-      "type": "stock",
-      "name": "TXN",
-      "index": "NASDAQ",
-      "currentPrice": 261.8500061035156,
-      "ema50": 286.7854299894735,
-      "ema200": 269.65089951979104,
-      "ema50Distance": -8.694801506085284,
-      "ema200Distance": -2.8929602794456346
-    },
-    {
-      "symbol": "CSCO",
-      "type": "stock",
-      "name": "CSCO",
-      "index": "NASDAQ",
-      "currentPrice": 119.01000213623047,
-      "ema50": 106.53969755504174,
-      "ema200": 103.26420077183965,
-      "ema50Distance": 11.704843234369216,
-      "ema200Distance": 15.248073627355982
-    },
-    {
       "symbol": "QCOM",
       "type": "stock",
       "name": "QCOM",
@@ -224,6 +213,17 @@
       "ema200": 168.78486814845888,
       "ema50Distance": -11.73997960478709,
       "ema200Distance": -12.107046247160778
+    },
+    {
+      "symbol": "TXN",
+      "type": "stock",
+      "name": "TXN",
+      "index": "NASDAQ",
+      "currentPrice": 261.8500061035156,
+      "ema50": 286.7854299894735,
+      "ema200": 269.65089951979104,
+      "ema50Distance": -8.694801506085284,
+      "ema200Distance": -2.8929602794456346
     },
     {
       "symbol": "INTU",
@@ -248,28 +248,6 @@
       "ema200Distance": 2.466944084096646
     },
     {
-      "symbol": "AMGN",
-      "type": "stock",
-      "name": "AMGN",
-      "index": "NASDAQ",
-      "currentPrice": 474.8299865722656,
-      "ema50": 454.32921560814094,
-      "ema200": 410.6363361452695,
-      "ema50Distance": 4.512316236736711,
-      "ema200Distance": 15.632725303755516
-    },
-    {
-      "symbol": "SBUX",
-      "type": "stock",
-      "name": "SBUX",
-      "index": "NASDAQ",
-      "currentPrice": 104.43000030517578,
-      "ema50": 104.14067053865617,
-      "ema200": 101.85832144099567,
-      "ema50Distance": 0.27782591087909075,
-      "ema200Distance": 2.524760694853815
-    },
-    {
       "symbol": "AMAT",
       "type": "stock",
       "name": "AMAT",
@@ -279,17 +257,6 @@
       "ema200": 424.65489103339587,
       "ema50Distance": -21.309273963881424,
       "ema200Distance": -29.9972765437208
-    },
-    {
-      "symbol": "HON",
-      "type": "stock",
-      "name": "HON",
-      "index": "NASDAQ",
-      "currentPrice": 224.1699981689453,
-      "ema50": 223.17528162958953,
-      "ema200": 229.25666587640046,
-      "ema50Distance": 0.4457108923947671,
-      "ema200Distance": -2.218765455743622
     },
     {
       "symbol": "PANW",
@@ -303,6 +270,17 @@
       "ema200Distance": 36.58016134517495
     },
     {
+      "symbol": "SBUX",
+      "type": "stock",
+      "name": "SBUX",
+      "index": "NASDAQ",
+      "currentPrice": 104.43000030517578,
+      "ema50": 104.14067053865617,
+      "ema200": 101.85832144099567,
+      "ema50Distance": 0.27782591087909075,
+      "ema200Distance": 2.524760694853815
+    },
+    {
       "symbol": "BKNG",
       "type": "stock",
       "name": "BKNG",
@@ -312,6 +290,17 @@
       "ema200": 168.49175291961188,
       "ema50Distance": -1.930104935014559,
       "ema200Distance": -10.143973652693884
+    },
+    {
+      "symbol": "HON",
+      "type": "stock",
+      "name": "HON",
+      "index": "NASDAQ",
+      "currentPrice": 224.1699981689453,
+      "ema50": 223.17528162958953,
+      "ema200": 229.25666587640046,
+      "ema50Distance": 0.4457108923947671,
+      "ema200Distance": -2.218765455743622
     },
     {
       "symbol": "ISRG",
@@ -325,15 +314,15 @@
       "ema200Distance": -3.8823961199775803
     },
     {
-      "symbol": "GILD",
+      "symbol": "AMGN",
       "type": "stock",
-      "name": "GILD",
+      "name": "AMGN",
       "index": "NASDAQ",
-      "currentPrice": 159.6199951171875,
-      "ema50": 164.66752021333542,
-      "ema200": 150.59257502553157,
-      "ema50Distance": -3.065282752548036,
-      "ema200Distance": 5.9945983991079315
+      "currentPrice": 474.8299865722656,
+      "ema50": 454.32921560814094,
+      "ema200": 410.6363361452695,
+      "ema50Distance": 4.512316236736711,
+      "ema200Distance": 15.632725303755516
     },
     {
       "symbol": "ADP",
@@ -347,6 +336,17 @@
       "ema200Distance": 16.777761118634103
     },
     {
+      "symbol": "GILD",
+      "type": "stock",
+      "name": "GILD",
+      "index": "NASDAQ",
+      "currentPrice": 159.6199951171875,
+      "ema50": 164.66752021333542,
+      "ema200": 150.59257502553157,
+      "ema50Distance": -3.065282752548036,
+      "ema200Distance": 5.9945983991079315
+    },
+    {
       "symbol": "VRTX",
       "type": "stock",
       "name": "VRTX",
@@ -356,17 +356,6 @@
       "ema200": 505.00771670692086,
       "ema50Distance": 0.03262830869451163,
       "ema200Distance": 4.849882978578946
-    },
-    {
-      "symbol": "ADI",
-      "type": "stock",
-      "name": "ADI",
-      "index": "NASDAQ",
-      "currentPrice": 326.8299865722656,
-      "ema50": 375.7566950970481,
-      "ema200": 376.38110007736253,
-      "ema50Distance": -13.020848108147751,
-      "ema200Distance": -13.165143917936373
     },
     {
       "symbol": "LRCX",
@@ -380,17 +369,6 @@
       "ema200Distance": -34.14587772520266
     },
     {
-      "symbol": "MU",
-      "type": "stock",
-      "name": "MU",
-      "index": "NASDAQ",
-      "currentPrice": 739.6500244140625,
-      "ema50": 799.339217468439,
-      "ema200": 779.7721443692839,
-      "ema50Distance": -7.467316972563431,
-      "ema200Distance": -5.145364610026434
-    },
-    {
       "symbol": "REGN",
       "type": "stock",
       "name": "REGN",
@@ -400,6 +378,17 @@
       "ema200": 812.3962478760772,
       "ema50Distance": 12.411501726507563,
       "ema200Distance": 27.335641124344896
+    },
+    {
+      "symbol": "ADI",
+      "type": "stock",
+      "name": "ADI",
+      "index": "NASDAQ",
+      "currentPrice": 326.8299865722656,
+      "ema50": 375.7566950970481,
+      "ema200": 376.38110007736253,
+      "ema50Distance": -13.020848108147751,
+      "ema200Distance": -13.165143917936373
     },
     {
       "symbol": "MDLZ",
@@ -435,6 +424,28 @@
       "ema200Distance": -35.82919007607986
     },
     {
+      "symbol": "MU",
+      "type": "stock",
+      "name": "MU",
+      "index": "NASDAQ",
+      "currentPrice": 739.6500244140625,
+      "ema50": 799.339217468439,
+      "ema200": 779.7721443692839,
+      "ema50Distance": -7.467316972563431,
+      "ema200Distance": -5.145364610026434
+    },
+    {
+      "symbol": "SNPS",
+      "type": "stock",
+      "name": "SNPS",
+      "index": "NASDAQ",
+      "currentPrice": 453.54998779296875,
+      "ema50": 447.7750199558396,
+      "ema200": 436.8331694247923,
+      "ema50Distance": 1.289702993637007,
+      "ema200Distance": 3.8268198338025994
+    },
+    {
       "symbol": "KLAC",
       "type": "stock",
       "name": "KLAC",
@@ -457,6 +468,17 @@
       "ema200Distance": -5.327125065728906
     },
     {
+      "symbol": "MELI",
+      "type": "stock",
+      "name": "MELI",
+      "index": "NASDAQ",
+      "currentPrice": 1424.0,
+      "ema50": 1584.4253933412692,
+      "ema200": 1713.083105838406,
+      "ema50Distance": -10.125146568306432,
+      "ema200Distance": -16.87501936439475
+    },
+    {
       "symbol": "CRWD",
       "type": "stock",
       "name": "CRWD",
@@ -468,26 +490,15 @@
       "ema200Distance": 15.812635923713856
     },
     {
-      "symbol": "MAR",
+      "symbol": "PDD",
       "type": "stock",
-      "name": "MAR",
+      "name": "PDD",
       "index": "NASDAQ",
-      "currentPrice": 409.42999267578125,
-      "ema50": 406.4584162626377,
-      "ema200": 373.7738583490603,
-      "ema50Distance": 0.7310898960998383,
-      "ema200Distance": 9.53949387584575
-    },
-    {
-      "symbol": "MELI",
-      "type": "stock",
-      "name": "MELI",
-      "index": "NASDAQ",
-      "currentPrice": 1424.0,
-      "ema50": 1584.4253933412692,
-      "ema200": 1713.083105838406,
-      "ema50Distance": -10.125146568306432,
-      "ema200Distance": -16.87501936439475
+      "currentPrice": 86.08000183105469,
+      "ema50": 83.2191068292442,
+      "ema200": 87.42508948509371,
+      "ema50Distance": 3.4377862378176083,
+      "ema200Distance": -1.538560225629923
     },
     {
       "symbol": "CTAS",
@@ -501,15 +512,15 @@
       "ema200Distance": 8.483039815987517
     },
     {
-      "symbol": "SNPS",
+      "symbol": "MAR",
       "type": "stock",
-      "name": "SNPS",
+      "name": "MAR",
       "index": "NASDAQ",
-      "currentPrice": 453.54998779296875,
-      "ema50": 447.7750199558396,
-      "ema200": 436.8331694247923,
-      "ema50Distance": 1.289702993637007,
-      "ema200Distance": 3.8268198338025994
+      "currentPrice": 409.42999267578125,
+      "ema50": 406.4584162626377,
+      "ema200": 373.7738583490603,
+      "ema50Distance": 0.7310898960998383,
+      "ema200Distance": 9.53949387584575
     },
     {
       "symbol": "NXPI",
@@ -534,15 +545,15 @@
       "ema200Distance": -19.46844542304783
     },
     {
-      "symbol": "PDD",
+      "symbol": "FTNT",
       "type": "stock",
-      "name": "PDD",
+      "name": "FTNT",
       "index": "NASDAQ",
-      "currentPrice": 86.08000183105469,
-      "ema50": 83.2191068292442,
-      "ema200": 87.42508948509371,
-      "ema50Distance": 3.4377862378176083,
-      "ema200Distance": -1.538560225629923
+      "currentPrice": 168.3699951171875,
+      "ema50": 157.4239481583591,
+      "ema200": 139.7547178103298,
+      "ema50Distance": 6.9532285823611275,
+      "ema200Distance": 20.47535693620974
     },
     {
       "symbol": "ORLY",
@@ -556,26 +567,15 @@
       "ema200Distance": -0.5746687955893492
     },
     {
-      "symbol": "FTNT",
+      "symbol": "CSX",
       "type": "stock",
-      "name": "FTNT",
+      "name": "CSX",
       "index": "NASDAQ",
-      "currentPrice": 168.3699951171875,
-      "ema50": 157.4239481583591,
-      "ema200": 139.7547178103298,
-      "ema50Distance": 6.9532285823611275,
-      "ema200Distance": 20.47535693620974
-    },
-    {
-      "symbol": "ADSK",
-      "type": "stock",
-      "name": "ADSK",
-      "index": "NASDAQ",
-      "currentPrice": 225.80999755859375,
-      "ema50": 242.33090665651065,
-      "ema200": 238.01187398742562,
-      "ema50Distance": -6.817499808777708,
-      "ema200Distance": -5.126583066808046
+      "currentPrice": 47.869998931884766,
+      "ema50": 50.077597592164395,
+      "ema200": 48.00641555885961,
+      "ema50Distance": -4.408355764704357,
+      "ema200Distance": -0.2841633256446421
     },
     {
       "symbol": "DASH",
@@ -589,15 +589,15 @@
       "ema200Distance": -5.266166207535243
     },
     {
-      "symbol": "CSX",
+      "symbol": "ADSK",
       "type": "stock",
-      "name": "CSX",
+      "name": "ADSK",
       "index": "NASDAQ",
-      "currentPrice": 47.869998931884766,
-      "ema50": 50.077597592164395,
-      "ema200": 48.00641555885961,
-      "ema50Distance": -4.408355764704357,
-      "ema200Distance": -0.2841633256446421
+      "currentPrice": 225.80999755859375,
+      "ema50": 242.33090665651065,
+      "ema200": 238.01187398742562,
+      "ema50Distance": -6.817499808777708,
+      "ema200Distance": -5.126583066808046
     },
     {
       "symbol": "ABNB",
@@ -609,6 +609,17 @@
       "ema200": 160.09124949630657,
       "ema50Distance": 4.9307222420829415,
       "ema200Distance": 16.04631693725581
+    },
+    {
+      "symbol": "WDAY",
+      "type": "stock",
+      "name": "WDAY",
+      "index": "NASDAQ",
+      "currentPrice": 163.13999938964844,
+      "ema50": 182.94072385692309,
+      "ema200": 166.4978639214971,
+      "ema50Distance": -10.823573914991549,
+      "ema200Distance": -2.0167613282005097
     },
     {
       "symbol": "ROP",
@@ -633,28 +644,6 @@
       "ema200Distance": -2.3234004369003354
     },
     {
-      "symbol": "WDAY",
-      "type": "stock",
-      "name": "WDAY",
-      "index": "NASDAQ",
-      "currentPrice": 163.13999938964844,
-      "ema50": 182.94072385692309,
-      "ema200": 166.4978639214971,
-      "ema50Distance": -10.823573914991549,
-      "ema200Distance": -2.0167613282005097
-    },
-    {
-      "symbol": "CPRT",
-      "type": "stock",
-      "name": "CPRT",
-      "index": "NASDAQ",
-      "currentPrice": 32.720001220703125,
-      "ema50": 30.217197773093577,
-      "ema200": 31.644543034575314,
-      "ema50Distance": 8.282711939086983,
-      "ema200Distance": 3.3985581177542965
-    },
-    {
       "symbol": "PCAR",
       "type": "stock",
       "name": "PCAR",
@@ -664,28 +653,6 @@
       "ema200": 116.22256852764194,
       "ema50Distance": -1.2325620201353567,
       "ema200Distance": -8.477325794702784
-    },
-    {
-      "symbol": "CHTR",
-      "type": "stock",
-      "name": "CHTR",
-      "index": "NASDAQ",
-      "currentPrice": 174.5500030517578,
-      "ema50": 136.76940752472387,
-      "ema200": 154.45365439151263,
-      "ema50Distance": 27.623571828520436,
-      "ema200Distance": 13.011248415854574
-    },
-    {
-      "symbol": "ODFL",
-      "type": "stock",
-      "name": "ODFL",
-      "index": "NASDAQ",
-      "currentPrice": 166.10000610351562,
-      "ema50": 176.256749039742,
-      "ema200": 194.25956647071567,
-      "ema50Distance": -5.7624703686871355,
-      "ema200Distance": -14.495842278864066
     },
     {
       "symbol": "AEP",
@@ -699,6 +666,39 @@
       "ema200Distance": -4.185390659107515
     },
     {
+      "symbol": "CHTR",
+      "type": "stock",
+      "name": "CHTR",
+      "index": "NASDAQ",
+      "currentPrice": 174.5500030517578,
+      "ema50": 136.76940752472387,
+      "ema200": 154.45365439151263,
+      "ema50Distance": 27.623571828520436,
+      "ema200Distance": 13.011248415854574
+    },
+    {
+      "symbol": "CPRT",
+      "type": "stock",
+      "name": "CPRT",
+      "index": "NASDAQ",
+      "currentPrice": 32.720001220703125,
+      "ema50": 30.217197773093577,
+      "ema200": 31.644543034575314,
+      "ema50Distance": 8.282711939086983,
+      "ema200Distance": 3.3985581177542965
+    },
+    {
+      "symbol": "ODFL",
+      "type": "stock",
+      "name": "ODFL",
+      "index": "NASDAQ",
+      "currentPrice": 166.10000610351562,
+      "ema50": 176.256749039742,
+      "ema200": 194.25956647071567,
+      "ema50Distance": -5.7624703686871355,
+      "ema200Distance": -14.495842278864066
+    },
+    {
       "symbol": "PAYX",
       "type": "stock",
       "name": "PAYX",
@@ -708,6 +708,17 @@
       "ema200": 107.87328193568753,
       "ema50Distance": -2.36804791511904,
       "ema200Distance": 1.3040456527947386
+    },
+    {
+      "symbol": "KDP",
+      "type": "stock",
+      "name": "KDP",
+      "index": "NASDAQ",
+      "currentPrice": 32.970001220703125,
+      "ema50": 34.25521222384606,
+      "ema200": 32.05186659284415,
+      "ema50Distance": -3.7518699190783593,
+      "ema200Distance": 2.864527796530755
     },
     {
       "symbol": "FAST",
@@ -732,17 +743,6 @@
       "ema200Distance": -23.692399121132684
     },
     {
-      "symbol": "KDP",
-      "type": "stock",
-      "name": "KDP",
-      "index": "NASDAQ",
-      "currentPrice": 32.970001220703125,
-      "ema50": 34.25521222384606,
-      "ema200": 32.05186659284415,
-      "ema50Distance": -3.7518699190783593,
-      "ema200Distance": 2.864527796530755
-    },
-    {
       "symbol": "ROST",
       "type": "stock",
       "name": "ROST",
@@ -752,17 +752,6 @@
       "ema200": 223.07142927441384,
       "ema50Distance": -11.547215160694737,
       "ema200Distance": -13.498556340670929
-    },
-    {
-      "symbol": "BKR",
-      "type": "stock",
-      "name": "BKR",
-      "index": "NASDAQ",
-      "currentPrice": 44.619998931884766,
-      "ema50": 50.403998540197264,
-      "ema200": 57.288785254771454,
-      "ema50Distance": -11.475279294954646,
-      "ema200Distance": -22.113902863443126
     },
     {
       "symbol": "DXCM",
@@ -776,6 +765,17 @@
       "ema200Distance": -1.4760894285379402
     },
     {
+      "symbol": "BKR",
+      "type": "stock",
+      "name": "BKR",
+      "index": "NASDAQ",
+      "currentPrice": 44.619998931884766,
+      "ema50": 50.403998540197264,
+      "ema200": 57.288785254771454,
+      "ema50Distance": -11.475279294954646,
+      "ema200Distance": -22.113902863443126
+    },
+    {
       "symbol": "VRSK",
       "type": "stock",
       "name": "VRSK",
@@ -785,6 +785,17 @@
       "ema200": 193.30683809804222,
       "ema50Distance": 7.826971079862943,
       "ema200Distance": 9.58743023381753
+    },
+    {
+      "symbol": "GEHC",
+      "type": "stock",
+      "name": "GEHC",
+      "index": "NASDAQ",
+      "currentPrice": 76.54000091552734,
+      "ema50": 77.86348329067084,
+      "ema200": 73.21208716601791,
+      "ema50Distance": -1.6997471975442318,
+      "ema200Distance": 4.545579669055136
     },
     {
       "symbol": "AZN",
@@ -807,17 +818,6 @@
       "ema200": 59.539579675817066,
       "ema50Distance": -2.9667830469893706,
       "ema200Distance": 1.7810317171834744
-    },
-    {
-      "symbol": "GEHC",
-      "type": "stock",
-      "name": "GEHC",
-      "index": "NASDAQ",
-      "currentPrice": 76.54000091552734,
-      "ema50": 77.86348329067084,
-      "ema200": 73.21208716601791,
-      "ema50Distance": -1.6997471975442318,
-      "ema200Distance": 4.545579669055136
     },
     {
       "symbol": "KHC",
@@ -886,15 +886,15 @@
       "ema200Distance": 15.18766831941891
     },
     {
-      "symbol": "ZS",
+      "symbol": "CCEP",
       "type": "stock",
-      "name": "ZS",
+      "name": "CCEP",
       "index": "NASDAQ",
-      "currentPrice": 253.7100067138672,
-      "ema50": 234.37033434785016,
-      "ema200": 188.05648908826768,
-      "ema50Distance": 8.251757808781923,
-      "ema200Distance": 34.91159382156914
+      "currentPrice": 116.6500015258789,
+      "ema50": 114.49520884204443,
+      "ema200": 107.78271876571543,
+      "ema50Distance": 1.8819937581905162,
+      "ema200Distance": 8.226998596535744
     },
     {
       "symbol": "CSGP",
@@ -908,59 +908,15 @@
       "ema200Distance": -7.467912755691406
     },
     {
-      "symbol": "CCEP",
+      "symbol": "ZS",
       "type": "stock",
-      "name": "CCEP",
+      "name": "ZS",
       "index": "NASDAQ",
-      "currentPrice": 116.6500015258789,
-      "ema50": 114.49520884204443,
-      "ema200": 107.78271876571543,
-      "ema50Distance": 1.8819937581905162,
-      "ema200Distance": 8.226998596535744
-    },
-    {
-      "symbol": "CDW",
-      "type": "stock",
-      "name": "CDW",
-      "index": "NASDAQ",
-      "currentPrice": 166.60000610351562,
-      "ema50": 163.58868631402058,
-      "ema200": 145.0544054549996,
-      "ema50Distance": 1.8407873168652975,
-      "ema200Distance": 14.853461762111145
-    },
-    {
-      "symbol": "ON",
-      "type": "stock",
-      "name": "ON",
-      "index": "NASDAQ",
-      "currentPrice": 61.0,
-      "ema50": 70.5571054678929,
-      "ema200": 76.99290874389298,
-      "ema50Distance": -13.545206261673915,
-      "ema200Distance": -20.77192433018908
-    },
-    {
-      "symbol": "BIIB",
-      "type": "stock",
-      "name": "BIIB",
-      "index": "NASDAQ",
-      "currentPrice": 300.32000732421875,
-      "ema50": 260.89457331536704,
-      "ema200": 223.68087187540863,
-      "ema50Distance": 15.111634369333776,
-      "ema200Distance": 34.26271312618028
-    },
-    {
-      "symbol": "FANG",
-      "type": "stock",
-      "name": "FANG",
-      "index": "NASDAQ",
-      "currentPrice": 165.8300018310547,
-      "ema50": 183.6687864126525,
-      "ema200": 189.28095678691668,
-      "ema50Distance": -9.712474792270392,
-      "ema200Distance": -12.389495147291514
+      "currentPrice": 253.7100067138672,
+      "ema50": 234.37033434785016,
+      "ema200": 188.05648908826768,
+      "ema50Distance": 8.251757808781923,
+      "ema200Distance": 34.91159382156914
     },
     {
       "symbol": "TTWO",
@@ -974,15 +930,48 @@
       "ema200Distance": -4.266011996497675
     },
     {
-      "symbol": "MDB",
+      "symbol": "ON",
       "type": "stock",
-      "name": "MDB",
+      "name": "ON",
       "index": "NASDAQ",
-      "currentPrice": 257.3699951171875,
-      "ema50": 315.57219044710973,
-      "ema200": 335.89846319496536,
-      "ema50Distance": -18.443385409677596,
-      "ema200Distance": -23.378632736464063
+      "currentPrice": 61.0,
+      "ema50": 70.5571054678929,
+      "ema200": 76.99290874389298,
+      "ema50Distance": -13.545206261673915,
+      "ema200Distance": -20.77192433018908
+    },
+    {
+      "symbol": "FANG",
+      "type": "stock",
+      "name": "FANG",
+      "index": "NASDAQ",
+      "currentPrice": 165.8300018310547,
+      "ema50": 183.6687864126525,
+      "ema200": 189.28095678691668,
+      "ema50Distance": -9.712474792270392,
+      "ema200Distance": -12.389495147291514
+    },
+    {
+      "symbol": "CDW",
+      "type": "stock",
+      "name": "CDW",
+      "index": "NASDAQ",
+      "currentPrice": 166.60000610351562,
+      "ema50": 163.58868631402058,
+      "ema200": 145.0544054549996,
+      "ema50Distance": 1.8407873168652975,
+      "ema200Distance": 14.853461762111145
+    },
+    {
+      "symbol": "BIIB",
+      "type": "stock",
+      "name": "BIIB",
+      "index": "NASDAQ",
+      "currentPrice": 300.32000732421875,
+      "ema50": 260.89457331536704,
+      "ema200": 223.68087187540863,
+      "ema50Distance": 15.111634369333776,
+      "ema200Distance": 34.26271312618028
     },
     {
       "symbol": "GFS",
@@ -1005,6 +994,17 @@
       "ema200": 202.1882489155674,
       "ema50Distance": -14.596674694685763,
       "ema200Distance": -12.952408983226057
+    },
+    {
+      "symbol": "MDB",
+      "type": "stock",
+      "name": "MDB",
+      "index": "NASDAQ",
+      "currentPrice": 257.3699951171875,
+      "ema50": 315.57219044710973,
+      "ema200": 335.89846319496536,
+      "ema50Distance": -18.443385409677596,
+      "ema200Distance": -23.378632736464063
     },
     {
       "symbol": "ILMN",
@@ -1066,693 +1066,704 @@
       "type": "crypto",
       "name": "Bitcoin",
       "index": "CRYPTO",
-      "currentPrice": 44370.078125,
-      "ema50": 60504.51160872528,
-      "ema200": 69576.89794293638,
-      "ema50Distance": -26.666496521886735,
-      "ema200Distance": -36.22872039884532
-    },
-    {
-      "symbol": "SOL-USD",
-      "type": "crypto",
-      "name": "Solana",
-      "index": "CRYPTO",
-      "currentPrice": 55.0,
-      "ema50": 73.44184144406834,
-      "ema200": 85.2554812105868,
-      "ema50Distance": -25.110810243113573,
-      "ema200Distance": -35.4880188123667
-    },
-    {
-      "symbol": "ETH-USD",
-      "type": "crypto",
-      "name": "Ethereum",
-      "index": "CRYPTO",
-      "currentPrice": 1371.56005859375,
-      "ema50": 1761.4235186654196,
-      "ema200": 2043.1083355967667,
-      "ema50Distance": -22.13343105393858,
-      "ema200Distance": -32.86895096567974
-    },
-    {
-      "symbol": "ADA-USD",
-      "type": "crypto",
-      "name": "Cardano",
-      "index": "CRYPTO",
-      "currentPrice": 0.11727999895811081,
-      "ema50": 0.15286858599232808,
-      "ema200": 0.18978035256287995,
-      "ema50Distance": -23.280510382952933,
-      "ema200Distance": -38.20224413417484
-    },
-    {
-      "symbol": "AVAX-USD",
-      "type": "crypto",
-      "name": "Avalanche",
-      "index": "CRYPTO",
-      "currentPrice": 5.48199987411499,
-      "ema50": 6.873067559184433,
-      "ema200": 7.856846465803823,
-      "ema50Distance": -20.239400720142324,
-      "ema200Distance": -30.226460476542677
-    },
-    {
-      "symbol": "XRP-USD",
-      "type": "crypto",
-      "name": "Ripple",
-      "index": "CRYPTO",
-      "currentPrice": 0.7390000224113464,
-      "ema50": 0.9641534514332611,
-      "ema200": 1.1699074085572103,
-      "ema50Distance": -23.352447547349765,
-      "ema200Distance": -36.832605981808506
-    },
-    {
-      "symbol": "USDC-USD",
-      "type": "crypto",
-      "name": "USD Coin",
-      "index": "CRYPTO",
-      "currentPrice": 0.9998074769973755,
-      "ema50": 0.9998313146004572,
-      "ema200": 0.9998134545427753,
-      "ema50Distance": -0.00238416248156745,
-      "ema200Distance": -0.0005978660691763582
-    },
-    {
-      "symbol": "DOGE-USD",
-      "type": "crypto",
-      "name": "Dogecoin",
-      "index": "CRYPTO",
-      "currentPrice": 0.044780001044273376,
-      "ema50": 0.058748573481880076,
-      "ema200": 0.07584249759202279,
-      "ema50Distance": -23.77687084081293,
-      "ema200Distance": -40.95658441371873
+      "currentPrice": 44784.828125,
+      "ema50": 60046.061243926175,
+      "ema200": 69395.01847648839,
+      "ema50Distance": -25.415877082978344,
+      "ema200Distance": -35.4639149780276
     },
     {
       "symbol": "BNB-USD",
       "type": "crypto",
       "name": "BNB",
       "index": "CRYPTO",
-      "currentPrice": 426.29998779296875,
-      "ema50": 563.1731960713946,
-      "ema200": 634.9326699918138,
-      "ema50Distance": -24.30392803372591,
-      "ema200Distance": -32.85902459571579
+      "currentPrice": 434.1700134277344,
+      "ema50": 558.800971338145,
+      "ema200": 643.2555215201528,
+      "ema50Distance": -22.303282260222343,
+      "ema200Distance": -32.504269469510945
+    },
+    {
+      "symbol": "ETH-USD",
+      "type": "crypto",
+      "name": "Ethereum",
+      "index": "CRYPTO",
+      "currentPrice": 1401.1400146484375,
+      "ema50": 1751.4560332588094,
+      "ema200": 2037.849846799029,
+      "ema50Distance": -20.001416647528618,
+      "ema200Distance": -31.244197561989623
+    },
+    {
+      "symbol": "SOL-USD",
+      "type": "crypto",
+      "name": "Solana",
+      "index": "CRYPTO",
+      "currentPrice": 55.779998779296875,
+      "ema50": 72.84679228553146,
+      "ema200": 85.05321495400729,
+      "ema50Distance": -23.42833908092934,
+      "ema200Distance": -34.41753047258704
+    },
+    {
+      "symbol": "XRP-USD",
+      "type": "crypto",
+      "name": "Ripple",
+      "index": "CRYPTO",
+      "currentPrice": 0.7443000078201294,
+      "ema50": 0.9588254256344699,
+      "ema200": 1.167086012333201,
+      "ema50Distance": -22.373772334247988,
+      "ema200Distance": -36.225779423733414
+    },
+    {
+      "symbol": "ADA-USD",
+      "type": "crypto",
+      "name": "Cardano",
+      "index": "CRYPTO",
+      "currentPrice": 0.12180999666452408,
+      "ema50": 0.15159988130002688,
+      "ema200": 0.18949193382340698,
+      "ema50Distance": -19.65033506625676,
+      "ema200Distance": -35.717582164715076
+    },
+    {
+      "symbol": "USDC-USD",
+      "type": "crypto",
+      "name": "USD Coin",
+      "index": "CRYPTO",
+      "currentPrice": 0.9998993277549744,
+      "ema50": 0.9998358852528488,
+      "ema200": 0.999830701656354,
+      "ema50Distance": 0.006345291568474609,
+      "ema200Distance": 0.006863771887246692
+    },
+    {
+      "symbol": "AVAX-USD",
+      "type": "crypto",
+      "name": "Avalanche",
+      "index": "CRYPTO",
+      "currentPrice": 5.579999923706055,
+      "ema50": 6.82477495937355,
+      "ema200": 7.849533500521553,
+      "ema50Distance": -18.23906345743822,
+      "ema200Distance": -28.912973957811662
+    },
+    {
+      "symbol": "DOGE-USD",
+      "type": "crypto",
+      "name": "Dogecoin",
+      "index": "CRYPTO",
+      "currentPrice": 0.044860001653432846,
+      "ema50": 0.05842713117027861,
+      "ema200": 0.07564467950861774,
+      "ema50Distance": -23.220598453321372,
+      "ema200Distance": -40.69642181731734
     },
     {
       "symbol": "TRX-USD",
       "type": "crypto",
       "name": "TRON",
       "index": "CRYPTO",
-      "currentPrice": 0.27696114778518677,
-      "ema50": 0.29602624323297627,
-      "ema200": 0.3206584930985115,
-      "ema50Distance": -6.440339626505695,
-      "ema200Distance": -13.627378115289842
-    },
-    {
-      "symbol": "SHIB-USD",
-      "type": "crypto",
-      "name": "Shiba Inu",
-      "index": "CRYPTO",
-      "currentPrice": 3.0900000638212077e-06,
-      "ema50": 3.866195600813734e-06,
-      "ema200": 4.587335787737098e-06,
-      "ema50Distance": -20.07646837188365,
-      "ema200Distance": -32.64063921194912
+      "currentPrice": 0.28048306703567505,
+      "ema50": 0.29576284595390884,
+      "ema200": 0.3207698828011329,
+      "ema50Distance": -5.16622663301494,
+      "ema200Distance": -12.55941343796119
     },
     {
       "symbol": "DOT-USD",
       "type": "crypto",
       "name": "Polkadot",
       "index": "CRYPTO",
-      "currentPrice": 0.538100004196167,
-      "ema50": 0.7034242128621705,
-      "ema200": 0.9150100553658097,
-      "ema50Distance": -23.502774804028142,
-      "ema200Distance": -41.19190264187411
+      "currentPrice": 0.5468000173568726,
+      "ema50": 0.6960280478865655,
+      "ema200": 0.9106587388685174,
+      "ema50Distance": -21.439944982506397,
+      "ema200Distance": -39.95555151249468
+    },
+    {
+      "symbol": "SHIB-USD",
+      "type": "crypto",
+      "name": "Shiba Inu",
+      "index": "CRYPTO",
+      "currentPrice": 3.150000111418194e-06,
+      "ema50": 3.834718501323618e-06,
+      "ema200": 4.572147328910627e-06,
+      "ema50Distance": -17.855766718445746,
+      "ema200Distance": -31.104579865567842
     },
     {
       "symbol": "LTC-USD",
       "type": "crypto",
       "name": "Litecoin",
       "index": "CRYPTO",
-      "currentPrice": 39.1510009765625,
-      "ema50": 44.0171210645653,
-      "ema200": 49.98218742679213,
-      "ema50Distance": -11.055062144716524,
-      "ema200Distance": -21.670092902784305
-    },
-    {
-      "symbol": "XMR-USD",
-      "type": "crypto",
-      "name": "Monero",
-      "index": "CRYPTO",
-      "currentPrice": 355.3714294433594,
-      "ema50": 448.01890424847056,
-      "ema200": 457.8381431602651,
-      "ema50Distance": -20.679367304940563,
-      "ema200Distance": -22.380554186599845
-    },
-    {
-      "symbol": "XLM-USD",
-      "type": "crypto",
-      "name": "Stellar",
-      "index": "CRYPTO",
-      "currentPrice": 0.11796499788761139,
-      "ema50": 0.13480352499650916,
-      "ema200": 0.17804803178984846,
-      "ema50Distance": -12.491162311470577,
-      "ema200Distance": -33.74540751630075
+      "currentPrice": 41.875,
+      "ema50": 44.012243884302485,
+      "ema200": 49.975559495310556,
+      "ema50Distance": -4.856021178835555,
+      "ema200Distance": -16.209042134026873
     },
     {
       "symbol": "LINK-USD",
       "type": "crypto",
       "name": "Chainlink",
       "index": "CRYPTO",
-      "currentPrice": 6.820000171661377,
-      "ema50": 8.976657791785318,
-      "ema200": 9.968418498987058,
-      "ema50Distance": -24.02517362416926,
-      "ema200Distance": -31.583930065191463
-    },
-    {
-      "symbol": "BCH-USD",
-      "type": "crypto",
-      "name": "Bitcoin Cash",
-      "index": "CRYPTO",
-      "currentPrice": 178.22000122070312,
-      "ema50": 215.72278247142717,
-      "ema200": 246.52679348299932,
-      "ema50Distance": -17.384710516466356,
-      "ema200Distance": -27.707654530056868
+      "currentPrice": 7.0370001792907715,
+      "ema50": 8.928479497688178,
+      "ema200": 9.960169606896452,
+      "ema50Distance": -21.184786490097906,
+      "ema200Distance": -29.34859086718432
     },
     {
       "symbol": "ATOM-USD",
       "type": "crypto",
       "name": "Cosmos",
       "index": "CRYPTO",
-      "currentPrice": 0.930400013923645,
-      "ema50": 1.2274175757738381,
-      "ema200": 1.5322495361635067,
-      "ema50Distance": -24.198574935912525,
-      "ema200Distance": -39.278819019700336
+      "currentPrice": 0.9294999837875366,
+      "ema50": 1.2148541465332634,
+      "ema200": 1.5261987585068209,
+      "ema50Distance": -23.48875900535222,
+      "ema200Distance": -39.097055438773474
+    },
+    {
+      "symbol": "XLM-USD",
+      "type": "crypto",
+      "name": "Stellar",
+      "index": "CRYPTO",
+      "currentPrice": 0.11671700328588486,
+      "ema50": 0.13430894701928786,
+      "ema200": 0.17303130178171205,
+      "ema50Distance": -13.098117529636099,
+      "ema200Distance": -32.54572896115097
+    },
+    {
+      "symbol": "XMR-USD",
+      "type": "crypto",
+      "name": "Monero",
+      "index": "CRYPTO",
+      "currentPrice": 356.10748291015625,
+      "ema50": 445.5705767050774,
+      "ema200": 453.18744115321954,
+      "ema50Distance": -20.078321700792348,
+      "ema200Distance": -21.421590588659146
+    },
+    {
+      "symbol": "BCH-USD",
+      "type": "crypto",
+      "name": "Bitcoin Cash",
+      "index": "CRYPTO",
+      "currentPrice": 180.92999267578125,
+      "ema50": 216.57454807140925,
+      "ema200": 246.04541981072325,
+      "ema50Distance": -16.458330728629864,
+      "ema200Distance": -26.46479954190316
     },
     {
       "symbol": "ALGO-USD",
       "type": "crypto",
       "name": "Algorand",
       "index": "CRYPTO",
-      "currentPrice": 0.09312999993562698,
-      "ema50": 0.09336711994082744,
-      "ema200": 0.09927842431120386,
-      "ema50Distance": -0.2539652131829023,
-      "ema200Distance": -6.193112368810034
+      "currentPrice": 0.09925000369548798,
+      "ema50": 0.09321312689836479,
+      "ema200": 0.09944305825786932,
+      "ema50Distance": 6.476423437340011,
+      "ema200Distance": -0.1941357856078111
     },
     {
       "symbol": "FIL-USD",
       "type": "crypto",
       "name": "Filecoin",
       "index": "CRYPTO",
-      "currentPrice": 0.36970001459121704,
-      "ema50": 0.5801751653822393,
-      "ema200": 0.7773237834466096,
-      "ema50Distance": -36.27786285067098,
-      "ema200Distance": -52.439379514159704
-    },
-    {
-      "symbol": "VET-USD",
-      "type": "crypto",
-      "name": "VeChain",
-      "index": "CRYPTO",
-      "currentPrice": 0.003751999931409955,
-      "ema50": 0.004812575703397636,
-      "ema200": 0.005759497479929744,
-      "ema50Distance": -22.03759145521438,
-      "ema200Distance": -34.8554288896794
-    },
-    {
-      "symbol": "AAVE-USD",
-      "type": "crypto",
-      "name": "Aave",
-      "index": "CRYPTO",
-      "currentPrice": 84.93000030517578,
-      "ema50": 103.33061671453166,
-      "ema200": 110.80938344992671,
-      "ema50Distance": -17.80751629518548,
-      "ema200Distance": -23.35486611244027
-    },
-    {
-      "symbol": "ETC-USD",
-      "type": "crypto",
-      "name": "Ethereum Classic",
-      "index": "CRYPTO",
-      "currentPrice": 4.553999900817871,
-      "ema50": 5.7793128304015795,
-      "ema200": 7.028311893329808,
-      "ema50Distance": -21.201706250231943,
-      "ema200Distance": -35.204925877865115
-    },
-    {
-      "symbol": "THETA-USD",
-      "type": "crypto",
-      "name": "Theta",
-      "index": "CRYPTO",
-      "currentPrice": 0.10971830785274506,
-      "ema50": 0.13508458421230002,
-      "ema200": 0.16219386576584832,
-      "ema50Distance": -18.778068946556566,
-      "ema200Distance": -32.353602070783474
-    },
-    {
-      "symbol": "ICP-USD",
-      "type": "crypto",
-      "name": "Internet Computer",
-      "index": "CRYPTO",
-      "currentPrice": 1.371999979019165,
-      "ema50": 2.0018740152104826,
-      "ema200": 2.4136801576285554,
-      "ema50Distance": -31.46421959651096,
-      "ema200Distance": -43.15734109662826
+      "currentPrice": 0.38670000433921814,
+      "ema50": 0.5722353887345079,
+      "ema200": 0.7756055455395566,
+      "ema50Distance": -32.42291337583982,
+      "ema200Distance": -50.14218160724896
     },
     {
       "symbol": "HBAR-USD",
       "type": "crypto",
       "name": "Hedera",
       "index": "CRYPTO",
-      "currentPrice": 0.04538000002503395,
-      "ema50": 0.05666951626698586,
-      "ema200": 0.07388025048687573,
-      "ema50Distance": -19.921673918591182,
-      "ema200Distance": -38.57627752210265
+      "currentPrice": 0.04574999958276749,
+      "ema50": 0.056090093822603396,
+      "ema200": 0.07298952757523285,
+      "ema50Distance": -18.43479576364877,
+      "ema200Distance": -37.31977572315238
+    },
+    {
+      "symbol": "ETC-USD",
+      "type": "crypto",
+      "name": "Ethereum Classic",
+      "index": "CRYPTO",
+      "currentPrice": 4.60699987411499,
+      "ema50": 5.739169562250769,
+      "ema200": 7.004138217707462,
+      "ema50Distance": -19.727064618940588,
+      "ema200Distance": -34.22460078717698
+    },
+    {
+      "symbol": "AAVE-USD",
+      "type": "crypto",
+      "name": "Aave",
+      "index": "CRYPTO",
+      "currentPrice": 87.16000366210938,
+      "ema50": 102.51422989604518,
+      "ema200": 110.62524390695482,
+      "ema50Distance": -14.977653589658527,
+      "ema200Distance": -21.21146983827823
+    },
+    {
+      "symbol": "VET-USD",
+      "type": "crypto",
+      "name": "VeChain",
+      "index": "CRYPTO",
+      "currentPrice": 0.003836000105366111,
+      "ema50": 0.004763310818575036,
+      "ema200": 0.00577404934559852,
+      "ema50Distance": -19.467776689960655,
+      "ema200Distance": -33.56481949205644
+    },
+    {
+      "symbol": "THETA-USD",
+      "type": "crypto",
+      "name": "Theta",
+      "index": "CRYPTO",
+      "currentPrice": 0.11326232552528381,
+      "ema50": 0.13427724873135413,
+      "ema200": 0.16173408891349908,
+      "ema50Distance": -15.65039752051702,
+      "ema200Distance": -29.97003520645522
+    },
+    {
+      "symbol": "ICP-USD",
+      "type": "crypto",
+      "name": "Internet Computer",
+      "index": "CRYPTO",
+      "currentPrice": 1.440000057220459,
+      "ema50": 1.9779522092186717,
+      "ema200": 2.405786503507733,
+      "ema50Distance": -27.197429214465902,
+      "ema200Distance": -40.14431226042372
     },
     {
       "symbol": "AXS-USD",
       "type": "crypto",
       "name": "Axie Infinity",
       "index": "CRYPTO",
-      "currentPrice": 0.48829999566078186,
-      "ema50": 0.6648131147791134,
-      "ema200": 0.8998737927838938,
-      "ema50Distance": -26.550787761907902,
-      "ema200Distance": -45.736835590005015
+      "currentPrice": 0.5051000118255615,
+      "ema50": 0.6600346732851681,
+      "ema200": 0.898021589381666,
+      "ema50Distance": -23.473715507771058,
+      "ema200Distance": -43.75413488963569
     },
     {
       "symbol": "SAND-USD",
       "type": "crypto",
       "name": "Sandbox",
       "index": "CRYPTO",
-      "currentPrice": 0.026183199137449265,
-      "ema50": 0.03530073559926774,
-      "ema200": 0.04624402378385354,
-      "ema50Distance": -25.828176968662387,
-      "ema200Distance": -43.380361406631465
+      "currentPrice": 0.027307799085974693,
+      "ema50": 0.03493568777425312,
+      "ema200": 0.04616153349105576,
+      "ema50Distance": -21.834087645756963,
+      "ema200Distance": -40.842955117022186
     },
     {
       "symbol": "MANA-USD",
       "type": "crypto",
       "name": "Decentraland",
       "index": "CRYPTO",
-      "currentPrice": 0.04676410183310509,
-      "ema50": 0.05949803572982514,
-      "ema200": 0.07200862557427419,
-      "ema50Distance": -21.40227612646512,
-      "ema200Distance": -35.057638636819036
+      "currentPrice": 0.047975800931453705,
+      "ema50": 0.05912245017281103,
+      "ema200": 0.0717697868389902,
+      "ema50Distance": -18.85349678299259,
+      "ema200Distance": -33.15320687926301
     },
     {
       "symbol": "SNX-USD",
       "type": "crypto",
       "name": "Synthetix",
       "index": "CRYPTO",
-      "currentPrice": 0.10678999871015549,
-      "ema50": 0.1454723477757666,
-      "ema200": 0.2049817447938182,
-      "ema50Distance": -26.590860501706278,
-      "ema200Distance": -47.902678447014544
+      "currentPrice": 0.11159999668598175,
+      "ema50": 0.1447313827735279,
+      "ema200": 0.20377297006957423,
+      "ema50Distance": -22.89163929248802,
+      "ema200Distance": -45.233169714374704
     },
     {
       "symbol": "EGLD-USD",
       "type": "crypto",
       "name": "MultiversX",
       "index": "CRYPTO",
-      "currentPrice": 1.7716000080108643,
-      "ema50": 2.397387624638147,
-      "ema200": 3.1537058040784474,
-      "ema50Distance": -26.102896761291866,
-      "ema200Distance": -43.82481695915361
+      "currentPrice": 1.8344000577926636,
+      "ema50": 2.390135006135411,
+      "ema200": 3.139290328709231,
+      "ema50Distance": -23.251194887158725,
+      "ema200Distance": -41.566409420089975
     },
     {
       "symbol": "FLOW-USD",
       "type": "crypto",
       "name": "Flow",
       "index": "CRYPTO",
-      "currentPrice": 0.01133000012487173,
-      "ema50": 0.01625160931783728,
-      "ema200": 0.024513754783120206,
-      "ema50Distance": -30.283826645794022,
-      "ema200Distance": -53.781049761200215
+      "currentPrice": 0.01128000020980835,
+      "ema50": 0.016125323092551956,
+      "ema200": 0.024426179249605336,
+      "ema50Distance": -30.047911939089072,
+      "ema200Distance": -53.820038350899246
     },
     {
       "symbol": "XTZ-USD",
       "type": "crypto",
       "name": "Tezos",
       "index": "CRYPTO",
-      "currentPrice": 0.17430000007152557,
-      "ema50": 0.22107773193516042,
-      "ema200": 0.2527846859620715,
-      "ema50Distance": -21.15895230793946,
-      "ema200Distance": -31.0480382115877
+      "currentPrice": 0.17569999396800995,
+      "ema50": 0.21923252750199976,
+      "ema200": 0.2557075160876686,
+      "ema50Distance": -19.856785865679864,
+      "ema200Distance": -31.288686130066008
     },
     {
       "symbol": "KLAY-USD",
       "type": "crypto",
       "name": "Klaytn",
       "index": "CRYPTO",
-      "currentPrice": 0.026758700609207153,
-      "ema50": 0.02852520986717794,
-      "ema200": 0.03430828013948861,
-      "ema50Distance": -6.19280021495439,
-      "ema200Distance": -22.00512383479095
-    },
-    {
-      "symbol": "ZEC-USD",
-      "type": "crypto",
-      "name": "Zcash",
-      "index": "CRYPTO",
-      "currentPrice": 629.6799926757812,
-      "ema50": 902.8191193858124,
-      "ema200": 875.7007435169924,
-      "ema50Distance": -30.254025512424644,
-      "ema200Distance": -28.09415804001053
+      "currentPrice": 0.02874870039522648,
+      "ema50": 0.028707670132714243,
+      "ema200": 0.03418030614570937,
+      "ema50Distance": 0.14292439031991824,
+      "ema200Distance": -15.891038913835814
     },
     {
       "symbol": "CHZ-USD",
       "type": "crypto",
       "name": "Chiliz",
       "index": "CRYPTO",
-      "currentPrice": 0.006430999841541052,
-      "ema50": 0.00916394318799903,
-      "ema200": 0.015568254941716538,
-      "ema50Distance": -29.822787967924135,
-      "ema200Distance": -58.691581904220946
+      "currentPrice": 0.006599999964237213,
+      "ema50": 0.009088452476291004,
+      "ema200": 0.015435225077073957,
+      "ema50Distance": -27.38037656625705,
+      "ema200Distance": -57.240662631863806
     },
     {
       "symbol": "BAT-USD",
       "type": "crypto",
       "name": "Basic Attention",
       "index": "CRYPTO",
-      "currentPrice": 0.05620000138878822,
-      "ema50": 0.08888952114304208,
-      "ema200": 0.0982971280924066,
-      "ema50Distance": -36.775448144950055,
-      "ema200Distance": -42.82640553246271
-    },
-    {
-      "symbol": "1INCH-USD",
-      "type": "crypto",
-      "name": "1inch",
-      "index": "CRYPTO",
-      "currentPrice": 0.04554000124335289,
-      "ema50": 0.0618002080350466,
-      "ema200": 0.07823317656831405,
-      "ema50Distance": -26.31092565654896,
-      "ema200Distance": -41.78940030181841
-    },
-    {
-      "symbol": "CRV-USD",
-      "type": "crypto",
-      "name": "Curve",
-      "index": "CRYPTO",
-      "currentPrice": 0.11569999903440475,
-      "ema50": 0.196658329988377,
-      "ema200": 0.24878304130205026,
-      "ema50Distance": -41.166998091948145,
-      "ema200Distance": -53.49361498723215
+      "currentPrice": 0.05736999958753586,
+      "ema50": 0.08678249199461327,
+      "ema200": 0.0978818173423335,
+      "ema50Distance": -33.8921961458575,
+      "ema200Distance": -41.3885018226735
     },
     {
       "symbol": "ENJ-USD",
       "type": "crypto",
       "name": "Enjin",
       "index": "CRYPTO",
-      "currentPrice": 0.01498429011553526,
-      "ema50": 0.019109846396901598,
-      "ema200": 0.02624147593237194,
-      "ema50Distance": -21.588641769696494,
-      "ema200Distance": -42.89844765533794
+      "currentPrice": 0.015596319921314716,
+      "ema50": 0.019029009380782388,
+      "ema200": 0.026019630278815833,
+      "ema50Distance": -18.039244139184582,
+      "ema200Distance": -40.05940993707112
     },
     {
-      "symbol": "YFI-USD",
+      "symbol": "ZEC-USD",
       "type": "crypto",
-      "name": "Yearn.finance",
+      "name": "Zcash",
       "index": "CRYPTO",
-      "currentPrice": 1278.6800537109375,
-      "ema50": 1651.7824497926358,
-      "ema200": 1994.933318569213,
-      "ema50Distance": -22.58786537709839,
-      "ema200Distance": -35.90361934362697
+      "currentPrice": 627.760009765625,
+      "ema50": 902.8248328112719,
+      "ema200": 872.9303255386172,
+      "ema50Distance": -30.467130837455258,
+      "ema200Distance": -28.08589741932917
+    },
+    {
+      "symbol": "1INCH-USD",
+      "type": "crypto",
+      "name": "1inch",
+      "index": "CRYPTO",
+      "currentPrice": 0.04682999849319458,
+      "ema50": 0.061322160934242066,
+      "ema200": 0.07795723602354787,
+      "ema50Distance": -23.632830644353756,
+      "ema200Distance": -39.928605884578765
+    },
+    {
+      "symbol": "CRV-USD",
+      "type": "crypto",
+      "name": "Curve",
+      "index": "CRYPTO",
+      "currentPrice": 0.12449999898672104,
+      "ema50": 0.19360278549038276,
+      "ema200": 0.24779274014750158,
+      "ema50Distance": -35.69307452298738,
+      "ema200Distance": -49.75639766015302
     },
     {
       "symbol": "LRC-USD",
       "type": "crypto",
       "name": "Loopring",
       "index": "CRYPTO",
-      "currentPrice": 0.005523109342902899,
-      "ema50": 0.006442520208349636,
-      "ema200": 0.009414530743652795,
-      "ema50Distance": -14.27098147484524,
-      "ema200Distance": -41.33420461103133
+      "currentPrice": 0.005338556133210659,
+      "ema50": 0.006373941352429849,
+      "ema200": 0.00936100253241014,
+      "ema50Distance": -16.244034294800734,
+      "ema200Distance": -42.970252227501945
     },
     {
-      "symbol": "ZRX-USD",
+      "symbol": "YFI-USD",
       "type": "crypto",
-      "name": "0x",
+      "name": "Yearn.finance",
       "index": "CRYPTO",
-      "currentPrice": 0.06032399833202362,
-      "ema50": 0.07849695593092941,
-      "ema200": 0.09280836438763757,
-      "ema50Distance": -23.15116221181422,
-      "ema200Distance": -35.001549989540585
+      "currentPrice": 1336.699951171875,
+      "ema50": 1640.2459661472474,
+      "ema200": 1992.7742836901857,
+      "ema50Distance": -18.506127814986655,
+      "ema200Distance": -32.92266153211308
     },
     {
       "symbol": "SUSHI-USD",
       "type": "crypto",
       "name": "SushiSwap",
       "index": "CRYPTO",
-      "currentPrice": 0.12430000305175781,
-      "ema50": 0.15348755071864081,
-      "ema200": 0.1838703812817473,
-      "ema50Distance": -19.016231303597326,
-      "ema200Distance": -32.398028336444746
+      "currentPrice": 0.12700000405311584,
+      "ema50": 0.15321083440315483,
+      "ema200": 0.18345029378389963,
+      "ema50Distance": -17.107687228612384,
+      "ema200Distance": -30.77143599305486
+    },
+    {
+      "symbol": "ZRX-USD",
+      "type": "crypto",
+      "name": "0x",
+      "index": "CRYPTO",
+      "currentPrice": 0.06616699695587158,
+      "ema50": 0.07849326710804229,
+      "ema200": 0.09259898859416477,
+      "ema50Distance": -15.703601858238587,
+      "ema200Distance": -28.54457920068344
     },
     {
       "symbol": "OMG-USD",
       "type": "crypto",
       "name": "OMG Network",
       "index": "CRYPTO",
-      "currentPrice": 0.030773984268307686,
-      "ema50": 0.038111118204663924,
-      "ema200": 0.04548608242743172,
-      "ema50Distance": -19.251951351714318,
-      "ema200Distance": -32.344175127844096
+      "currentPrice": 0.030593864619731903,
+      "ema50": 0.03794833872053696,
+      "ema200": 0.04540626915967774,
+      "ema50Distance": -19.380226773471243,
+      "ema200Distance": -32.621937045423984
     },
     {
       "symbol": "BAL-USD",
       "type": "crypto",
       "name": "Balancer",
       "index": "CRYPTO",
-      "currentPrice": 0.10982828587293625,
-      "ema50": 0.1145173611389929,
-      "ema200": 0.11774486789272731,
-      "ema50Distance": -4.094641388361533,
-      "ema200Distance": -6.723504948855645
+      "currentPrice": 0.11075091361999512,
+      "ema50": 0.11456420594831833,
+      "ema200": 0.11756709883290777,
+      "ema50Distance": -3.3285198433125323,
+      "ema200Distance": -5.797697893864125
     },
     {
       "symbol": "REN-USD",
       "type": "crypto",
       "name": "Ren",
       "index": "CRYPTO",
-      "currentPrice": 0.002224298659712076,
-      "ema50": 0.0023410361713031716,
-      "ema200": 0.0028224280469112285,
-      "ema50Distance": -4.986574450326063,
-      "ema200Distance": -21.19201542989644
+      "currentPrice": 0.002103920793160796,
+      "ema50": 0.0023378626848083403,
+      "ema200": 0.002784174066011616,
+      "ema50Distance": -10.006656642741309,
+      "ema200Distance": -24.432857167773847
     },
     {
       "symbol": "ANT-USD",
       "type": "crypto",
       "name": "Aragon",
       "index": "CRYPTO",
-      "currentPrice": 0.05413631722331047,
-      "ema50": 0.07014289158707036,
-      "ema200": 0.06912156347950565,
-      "ema50Distance": -22.819952245468063,
-      "ema200Distance": -21.679553386604553
-    },
-    {
-      "symbol": "STORJ-USD",
-      "type": "crypto",
-      "name": "Storj",
-      "index": "CRYPTO",
-      "currentPrice": 0.009783576242625713,
-      "ema50": 0.014153142769444306,
-      "ema200": 0.03892441904507687,
-      "ema50Distance": -30.873471694585007,
-      "ema200Distance": -74.86519649453025
-    },
-    {
-      "symbol": "KNC-USD",
-      "type": "crypto",
-      "name": "Kyber Network",
-      "index": "CRYPTO",
-      "currentPrice": 0.07859999686479568,
-      "ema50": 0.09487274433316441,
-      "ema200": 0.11401999097331879,
-      "ema50Distance": -17.15218378338857,
-      "ema200Distance": -31.06472277901824
+      "currentPrice": 0.05045546218752861,
+      "ema50": 0.06886101665600222,
+      "ema200": 0.06907928122829189,
+      "ema50Distance": -26.72855464858912,
+      "ema200Distance": -26.960064884311173
     },
     {
       "symbol": "BNT-USD",
       "type": "crypto",
       "name": "Bancor",
       "index": "CRYPTO",
-      "currentPrice": 0.1754000037908554,
-      "ema50": 0.2251581393605615,
-      "ema200": 0.27664433866247967,
-      "ema50Distance": -22.09919468646208,
-      "ema200Distance": -36.59729143965876
+      "currentPrice": 0.17829999327659607,
+      "ema50": 0.22338825342805843,
+      "ema200": 0.27595978383843117,
+      "ema50Distance": -20.18380978388504,
+      "ema200Distance": -35.38913866486173
+    },
+    {
+      "symbol": "STORJ-USD",
+      "type": "crypto",
+      "name": "Storj",
+      "index": "CRYPTO",
+      "currentPrice": 0.00847749225795269,
+      "ema50": 0.013994162688373921,
+      "ema200": 0.038360218528555645,
+      "ema50Distance": -39.42122550143264,
+      "ema200Distance": -77.9003024926931
+    },
+    {
+      "symbol": "KNC-USD",
+      "type": "crypto",
+      "name": "Kyber Network",
+      "index": "CRYPTO",
+      "currentPrice": 0.08079999685287476,
+      "ema50": 0.09440788736364142,
+      "ema200": 0.11388427876291343,
+      "ema50Distance": -14.413933931549202,
+      "ema200Distance": -29.050789335825883
     },
     {
       "symbol": "REP-USD",
       "type": "crypto",
       "name": "Augur",
       "index": "CRYPTO",
-      "currentPrice": 0.10521383583545685,
-      "ema50": 0.4891680811303092,
-      "ema200": 0.6890659030769651,
-      "ema50Distance": -78.49127122269677,
-      "ema200Distance": -84.73094730625425
+      "currentPrice": 0.12408744543790817,
+      "ema50": 0.4744756453477418,
+      "ema200": 0.6991085178357966,
+      "ema50Distance": -73.8474573659171,
+      "ema200Distance": -82.25061742602695
     },
     {
       "symbol": "NMR-USD",
       "type": "crypto",
       "name": "Numeraire",
       "index": "CRYPTO",
-      "currentPrice": 7.53000020980835,
-      "ema50": 7.922753779119918,
-      "ema200": 8.960306655402348,
-      "ema50Distance": -4.957286068218526,
-      "ema200Distance": -15.962695258109704
-    },
-    {
-      "symbol": "OCEAN-USD",
-      "type": "crypto",
-      "name": "Ocean Protocol",
-      "index": "CRYPTO",
-      "currentPrice": 0.09740000218153,
-      "ema50": 0.10371578237268073,
-      "ema200": 0.11982802892971232,
-      "ema50Distance": -6.089507350439981,
-      "ema200Distance": -18.71684525607774
+      "currentPrice": 7.364829063415527,
+      "ema50": 7.936477184021269,
+      "ema200": 8.975076328249774,
+      "ema50Distance": -7.202794229115369,
+      "ema200Distance": -17.941321120198875
     },
     {
       "symbol": "RLC-USD",
       "type": "crypto",
       "name": "iExec RLC",
       "index": "CRYPTO",
-      "currentPrice": 0.2705000042915344,
-      "ema50": 0.34802292838435417,
-      "ema200": 0.39831256152430433,
-      "ema50Distance": -22.275234695802556,
-      "ema200Distance": -32.08850776476729
+      "currentPrice": 0.2766999900341034,
+      "ema50": 0.3443978310754994,
+      "ema200": 0.3955811632796213,
+      "ema50Distance": -19.656872062749784,
+      "ema200Distance": -30.0522836476633
+    },
+    {
+      "symbol": "OCEAN-USD",
+      "type": "crypto",
+      "name": "Ocean Protocol",
+      "index": "CRYPTO",
+      "currentPrice": 0.10019999742507935,
+      "ema50": 0.1035834679531738,
+      "ema200": 0.12069474793199245,
+      "ema50Distance": -3.266419434444883,
+      "ema200Distance": -16.980648170756545
     },
     {
       "symbol": "ANKR-USD",
       "type": "crypto",
       "name": "Ankr",
       "index": "CRYPTO",
-      "currentPrice": 0.002397600095719099,
-      "ema50": 0.0031547331807757844,
-      "ema200": 0.003837384611172201,
-      "ema50Distance": -23.999908761554845,
-      "ema200Distance": -37.51994291271452
+      "currentPrice": 0.0025295999366790056,
+      "ema50": 0.0031248845815092055,
+      "ema200": 0.003824304675351372,
+      "ema50Distance": -19.04981221875078,
+      "ema200Distance": -33.85464414007262
     },
     {
       "symbol": "SKL-USD",
       "type": "crypto",
       "name": "SKALE",
       "index": "CRYPTO",
-      "currentPrice": 0.002199999988079071,
-      "ema50": 0.0029285789754761606,
-      "ema200": 0.003914370550985041,
-      "ema50Distance": -24.87824277570077,
-      "ema200Distance": -43.79683886786224
+      "currentPrice": 0.0022670000325888395,
+      "ema50": 0.0029133404342723164,
+      "ema200": 0.0039030675572911985,
+      "ema50Distance": -22.18554323689663,
+      "ema200Distance": -41.91747902610787
     },
     {
       "symbol": "API3-USD",
       "type": "crypto",
       "name": "API3",
       "index": "CRYPTO",
-      "currentPrice": 0.1371999979019165,
-      "ema50": 0.1835861502264071,
-      "ema200": 0.23196907682915746,
-      "ema50Distance": -25.26669482816923,
-      "ema200Distance": -40.854186352190936
-    },
-    {
-      "symbol": "BAND-USD",
-      "type": "crypto",
-      "name": "Band Protocol",
-      "index": "CRYPTO",
-      "currentPrice": 0.11424999684095383,
-      "ema50": 0.1511814268284767,
-      "ema200": 0.1765632808520411,
-      "ema50Distance": -24.428549698385595,
-      "ema200Distance": -35.29232335873131
-    },
-    {
-      "symbol": "COTI-USD",
-      "type": "crypto",
-      "name": "COTI",
-      "index": "CRYPTO",
-      "currentPrice": 0.005444000009447336,
-      "ema50": 0.007872919560378387,
-      "ema200": 0.010641849906256105,
-      "ema50Distance": -30.85157332427149,
-      "ema200Distance": -48.84348062222781
+      "currentPrice": 0.1430400013923645,
+      "ema50": 0.18468572445789455,
+      "ema200": 0.2317801192992593,
+      "ema50Distance": -22.549508462428356,
+      "ema200Distance": -38.28633714366131
     },
     {
       "symbol": "AUDIO-USD",
       "type": "crypto",
       "name": "Audius",
       "index": "CRYPTO",
-      "currentPrice": 0.008078999817371368,
-      "ema50": 0.010440957584711927,
-      "ema200": 0.013335346346759543,
-      "ema50Distance": -22.6220415912716,
-      "ema200Distance": -39.41664800228794
+      "currentPrice": 0.008129999972879887,
+      "ema50": 0.010408034350547908,
+      "ema200": 0.013295330634913123,
+      "ema50Distance": -21.887268056029228,
+      "ema200Distance": -38.85071235813602
+    },
+    {
+      "symbol": "BAND-USD",
+      "type": "crypto",
+      "name": "Band Protocol",
+      "index": "CRYPTO",
+      "currentPrice": 0.11750999838113785,
+      "ema50": 0.15090421419274175,
+      "ema200": 0.17701656968157145,
+      "ema50Distance": -22.12941234957911,
+      "ema200Distance": -33.61638484322556
     },
     {
       "symbol": "CELR-USD",
       "type": "crypto",
       "name": "Celer Network",
       "index": "CRYPTO",
-      "currentPrice": 0.0014788999687880278,
-      "ema50": 0.001905974312745192,
-      "ema200": 0.0022309228885348197,
-      "ema50Distance": -22.407140594777758,
-      "ema200Distance": -33.70905034914453
+      "currentPrice": 0.001531900023110211,
+      "ema50": 0.00189817280256459,
+      "ema200": 0.002229007888082621,
+      "ema50Distance": -19.296071409279172,
+      "ema200Distance": -31.274356124960068
     },
     {
       "symbol": "CTSI-USD",
       "type": "crypto",
       "name": "Cartesi",
       "index": "CRYPTO",
-      "currentPrice": 0.01633100025355816,
-      "ema50": 0.02086548675950876,
-      "ema200": 0.02465190737599644,
-      "ema50Distance": -21.731994840159473,
-      "ema200Distance": -33.75360370914077
+      "currentPrice": 0.01667799986898899,
+      "ema50": 0.020706801765456112,
+      "ema200": 0.024751123098200614,
+      "ema50Distance": -19.456417954356063,
+      "ema200Distance": -32.6171996203216
+    },
+    {
+      "symbol": "COTI-USD",
+      "type": "crypto",
+      "name": "COTI",
+      "index": "CRYPTO",
+      "currentPrice": 0.005458000116050243,
+      "ema50": 0.007805175639734401,
+      "ema200": 0.010640775925030481,
+      "ema50Distance": -30.072039785180653,
+      "ema200Distance": -48.70674700318334
+    },
+    {
+      "symbol": "FET-USD",
+      "type": "crypto",
+      "name": "Fetch.ai",
+      "index": "CRYPTO",
+      "currentPrice": 0.08299999684095383,
+      "ema50": 0.12077027884753905,
+      "ema200": 0.17146834390960372,
+      "ema50Distance": -31.274484390539993,
+      "ema200Distance": -51.594565534084516
     },
     {
       "symbol": "INJ-USD",
@@ -1760,219 +1771,197 @@
       "name": "Injective",
       "index": "CRYPTO",
       "currentPrice": 4.775000095367432,
-      "ema50": 6.31975847172428,
-      "ema200": 6.349671502359681,
-      "ema50Distance": -24.443313510609173,
-      "ema200Distance": -24.79925782628386
-    },
-    {
-      "symbol": "FET-USD",
-      "type": "crypto",
-      "name": "Fetch.ai",
-      "index": "CRYPTO",
-      "currentPrice": 0.08269999921321869,
-      "ema50": 0.12130085103060198,
-      "ema200": 0.16773669465242305,
-      "ema50Distance": -31.822408078278862,
-      "ema200Distance": -50.69653698340356
-    },
-    {
-      "symbol": "NKN-USD",
-      "type": "crypto",
-      "name": "NKN",
-      "index": "CRYPTO",
-      "currentPrice": 0.0030559999868273735,
-      "ema50": 0.004118309191222642,
-      "ema200": 0.005427904257579574,
-      "ema50Distance": -25.79478992639429,
-      "ema200Distance": -43.698343931546916
-    },
-    {
-      "symbol": "OGN-USD",
-      "type": "crypto",
-      "name": "Origin Protocol",
-      "index": "CRYPTO",
-      "currentPrice": 0.015279999934136868,
-      "ema50": 0.01968111890385006,
-      "ema200": 0.020468407496114904,
-      "ema50Distance": -22.36213800249049,
-      "ema200Distance": -25.34836949558897
+      "ema50": 6.240536392654768,
+      "ema200": 6.351964824088468,
+      "ema50Distance": -23.484139905221944,
+      "ema200Distance": -24.82640840107828
     },
     {
       "symbol": "NU-USD",
       "type": "crypto",
       "name": "NuCypher",
       "index": "CRYPTO",
-      "currentPrice": 0.010246658697724342,
-      "ema50": 0.012426771167561992,
-      "ema200": 0.013849715253028371,
-      "ema50Distance": -17.54367599146324,
-      "ema200Distance": -26.015383634087254
+      "currentPrice": 0.010498714633286,
+      "ema50": 0.012366503814168763,
+      "ema200": 0.01382688984506103,
+      "ema50Distance": -15.103615451464691,
+      "ema200Distance": -24.070309730310434
     },
     {
-      "symbol": "PERP-USD",
+      "symbol": "NKN-USD",
       "type": "crypto",
-      "name": "Perpetual",
+      "name": "NKN",
       "index": "CRYPTO",
-      "currentPrice": 0.012299999594688416,
-      "ema50": 0.014460006894359185,
-      "ema200": 0.018047964811061353,
-      "ema50Distance": -14.937802695746868,
-      "ema200Distance": -31.848273622797002
+      "currentPrice": 0.00303900009021163,
+      "ema50": 0.004103935482917575,
+      "ema200": 0.00543571077196972,
+      "ema50Distance": -25.949126080044028,
+      "ema200Distance": -44.09194643168261
     },
     {
-      "symbol": "POLS-USD",
+      "symbol": "OGN-USD",
       "type": "crypto",
-      "name": "Polkastarter",
+      "name": "Origin Protocol",
       "index": "CRYPTO",
-      "currentPrice": 0.03449999913573265,
-      "ema50": 0.04428933023824823,
-      "ema200": 0.05715961246900166,
-      "ema50Distance": -22.103136466176494,
-      "ema200Distance": -39.64269937196931
-    },
-    {
-      "symbol": "QNT-USD",
-      "type": "crypto",
-      "name": "Quant",
-      "index": "CRYPTO",
-      "currentPrice": 114.54000091552734,
-      "ema50": 149.74129209288822,
-      "ema200": 124.99119046938647,
-      "ema50Distance": -23.50807227943822,
-      "ema200Distance": -8.36154093309391
+      "currentPrice": 0.015399999916553497,
+      "ema50": 0.019386473736896004,
+      "ema200": 0.02046498375761419,
+      "ema50Distance": -20.563171386632927,
+      "ema200Distance": -24.74951312471097
     },
     {
       "symbol": "POLY-USD",
       "type": "crypto",
       "name": "Polymath",
       "index": "CRYPTO",
-      "currentPrice": 0.0009865259053185582,
-      "ema50": 0.002413493462651485,
-      "ema200": 0.021503271081837073,
-      "ema50Distance": -59.12456691576233,
-      "ema200Distance": -95.41220541951947
+      "currentPrice": 0.000977347488515079,
+      "ema50": 0.002370966670400414,
+      "ema200": 0.011071968074850816,
+      "ema50Distance": -58.77852267109168,
+      "ema200Distance": -91.17277540986545
     },
     {
-      "symbol": "RARI-USD",
+      "symbol": "POLS-USD",
       "type": "crypto",
-      "name": "Rarible",
+      "name": "Polkastarter",
       "index": "CRYPTO",
-      "currentPrice": 0.08129999786615372,
-      "ema50": 0.0977021755020325,
-      "ema200": 0.10940458090306845,
-      "ema50Distance": -16.787934917106906,
-      "ema200Distance": -25.68867117348145
+      "currentPrice": 0.03700000047683716,
+      "ema50": 0.04409783771105997,
+      "ema200": 0.058989604468347806,
+      "ema50Distance": -16.0956582060318,
+      "ema200Distance": -37.27708329237851
+    },
+    {
+      "symbol": "QNT-USD",
+      "type": "crypto",
+      "name": "Quant",
+      "index": "CRYPTO",
+      "currentPrice": 113.95999908447266,
+      "ema50": 147.63646530085268,
+      "ema200": 124.84132580182737,
+      "ema50Distance": -22.810398601561158,
+      "ema200Distance": -8.71612556776887
+    },
+    {
+      "symbol": "PERP-USD",
+      "type": "crypto",
+      "name": "Perpetual",
+      "index": "CRYPTO",
+      "currentPrice": 0.01140000019222498,
+      "ema50": 0.014531607413203793,
+      "ema200": 0.018065093236556883,
+      "ema50Distance": -21.550315336301708,
+      "ema200Distance": -36.894872099770225
     },
     {
       "symbol": "RSR-USD",
       "type": "crypto",
       "name": "Reserve Rights",
       "index": "CRYPTO",
-      "currentPrice": 0.0009490000084042549,
-      "ema50": 0.0012567780442351779,
-      "ema200": 0.0014344437516058373,
-      "ema50Distance": -24.489450403967208,
-      "ema200Distance": -33.84195041862992
+      "currentPrice": 0.0009899999713525176,
+      "ema50": 0.0012455351798942326,
+      "ema200": 0.0014322655645664672,
+      "ema50Distance": -20.516097230060925,
+      "ema200Distance": -30.878742333501474
     },
     {
-      "symbol": "SRM-USD",
+      "symbol": "RARI-USD",
       "type": "crypto",
-      "name": "Serum",
+      "name": "Rarible",
       "index": "CRYPTO",
-      "currentPrice": 0.0027888284530490637,
-      "ema50": 0.003627593190230081,
-      "ema200": 0.005510311116245759,
-      "ema50Distance": -23.121797103379677,
-      "ema200Distance": -49.3889111845807
-    },
-    {
-      "symbol": "TRB-USD",
-      "type": "crypto",
-      "name": "Tellor",
-      "index": "CRYPTO",
-      "currentPrice": 11.5600004196167,
-      "ema50": 13.496176402949295,
-      "ema200": 15.515618883794943,
-      "ema50Distance": -14.346107560579064,
-      "ema200Distance": -25.494429154286784
-    },
-    {
-      "symbol": "WNXM-USD",
-      "type": "crypto",
-      "name": "Wrapped NXM",
-      "index": "CRYPTO",
-      "currentPrice": 42.44240951538086,
-      "ema50": 49.56727218573964,
-      "ema200": 54.11461861235128,
-      "ema50Distance": -14.374127032168179,
-      "ema200Distance": -21.569419495652365
+      "currentPrice": 0.07880000025033951,
+      "ema50": 0.0966484548358484,
+      "ema200": 0.10932415591489915,
+      "ema50Distance": -18.4673977621509,
+      "ema200Distance": -27.920778723707194
     },
     {
       "symbol": "SXP-USD",
       "type": "crypto",
       "name": "Swipe",
       "index": "CRYPTO",
-      "currentPrice": 9.991977276513353e-05,
-      "ema50": 9.999685140678147e-05,
-      "ema200": 0.02510613858082124,
-      "ema50Distance": -0.0770810686172409,
-      "ema200Distance": -99.60201059018505
+      "currentPrice": 9.985821816371754e-05,
+      "ema50": 9.99944375008436e-05,
+      "ema200": 0.024848388681164464,
+      "ema50Distance": -0.13622691474704138,
+      "ema200Distance": -99.598130005752
+    },
+    {
+      "symbol": "SRM-USD",
+      "type": "crypto",
+      "name": "Serum",
+      "index": "CRYPTO",
+      "currentPrice": 0.0028156274929642677,
+      "ema50": 0.003591657717087045,
+      "ema200": 0.005511115773143177,
+      "ema50Distance": -21.606463790546385,
+      "ema200Distance": -48.910028225401994
+    },
+    {
+      "symbol": "TRB-USD",
+      "type": "crypto",
+      "name": "Tellor",
+      "index": "CRYPTO",
+      "currentPrice": 11.789999961853027,
+      "ema50": 13.439851815174688,
+      "ema200": 15.497642936807148,
+      "ema50Distance": -12.275818781415754,
+      "ema200Distance": -23.92391533391449
     },
     {
       "symbol": "UMA-USD",
       "type": "crypto",
       "name": "UMA",
       "index": "CRYPTO",
-      "currentPrice": 0.21083000302314758,
-      "ema50": 0.2560734382615743,
-      "ema200": 0.3389607393938891,
-      "ema50Distance": -17.66814845990055,
-      "ema200Distance": -37.801055249011384
-    },
-    {
-      "symbol": "YGG-USD",
-      "type": "crypto",
-      "name": "Yield Guild",
-      "index": "CRYPTO",
-      "currentPrice": 0.01780337654054165,
-      "ema50": 0.020395709444667287,
-      "ema200": 0.02385366614392678,
-      "ema50Distance": -12.710187459566091,
-      "ema200Distance": -25.364191679716093
-    },
-    {
-      "symbol": "APE-USD",
-      "type": "crypto",
-      "name": "ApeCoin",
-      "index": "CRYPTO",
-      "currentPrice": 0.04599742218852043,
-      "ema50": 0.07384618905584729,
-      "ema200": 0.11597384053428902,
-      "ema50Distance": -37.71185381857121,
-      "ema200Distance": -60.338105579145015
+      "currentPrice": 0.20216000080108643,
+      "ema50": 0.2535446272372497,
+      "ema200": 0.3389207108382263,
+      "ema50Distance": -20.266501797366445,
+      "ema200Distance": -40.351830284699986
     },
     {
       "symbol": "XYO-USD",
       "type": "crypto",
       "name": "XYO",
       "index": "CRYPTO",
-      "currentPrice": 0.00215000007301569,
-      "ema50": 0.002485082204283459,
-      "ema200": 0.003135675320352804,
-      "ema50Distance": -13.483744348182872,
-      "ema200Distance": -31.43422537848124
+      "currentPrice": 0.0020600000862032175,
+      "ema50": 0.0024700650395718853,
+      "ema200": 0.0031154003129988173,
+      "ema50Distance": -16.601382829973605,
+      "ema200Distance": -33.87687362012538
     },
     {
-      "symbol": "GAL-USD",
+      "symbol": "WNXM-USD",
       "type": "crypto",
-      "name": "Galxe",
+      "name": "Wrapped NXM",
       "index": "CRYPTO",
-      "currentPrice": 0.9831463098526001,
-      "ema50": 0.8559778383705282,
-      "ema200": 0.869665237305083,
-      "ema50Distance": 14.856514477542385,
-      "ema200Distance": 13.048822429555996
+      "currentPrice": 43.39928436279297,
+      "ema50": 49.4355457389734,
+      "ema200": 54.01045349700113,
+      "ema50Distance": -12.210366621727488,
+      "ema200Distance": -19.646509975698194
+    },
+    {
+      "symbol": "YGG-USD",
+      "type": "crypto",
+      "name": "Yield Guild",
+      "index": "CRYPTO",
+      "currentPrice": 0.018227985128760338,
+      "ema50": 0.020324096400949253,
+      "ema200": 0.023850471437937042,
+      "ema50Distance": -10.313429098333811,
+      "ema200Distance": -23.57390009588433
+    },
+    {
+      "symbol": "APE-USD",
+      "type": "crypto",
+      "name": "ApeCoin",
+      "index": "CRYPTO",
+      "currentPrice": 0.048658985644578934,
+      "ema50": 0.0730048313046714,
+      "ema200": 0.11504053557969136,
+      "ema50Distance": -33.348266443476646,
+      "ema200Distance": -57.702747645092735
     },
     {
       "symbol": "ARB-USD",
@@ -1981,53 +1970,64 @@
       "index": "CRYPTO",
       "currentPrice": 0.0006290287710726261,
       "ema50": 0.0006290011441188992,
-      "ema200": 0.0006612474944054695,
+      "ema200": 0.0006609266268253495,
       "ema50Distance": 0.004392194511121469,
-      "ema200Distance": -4.872415185756032
+      "ema200Distance": -4.826232513272977
+    },
+    {
+      "symbol": "GAL-USD",
+      "type": "crypto",
+      "name": "Galxe",
+      "index": "CRYPTO",
+      "currentPrice": 0.9894424676895142,
+      "ema50": 0.8607445817360824,
+      "ema200": 0.8708443449956355,
+      "ema50Distance": 14.951925191774551,
+      "ema200Distance": 13.61875097144635
     },
     {
       "symbol": "OP-USD",
       "type": "crypto",
       "name": "Optimism",
       "index": "CRYPTO",
-      "currentPrice": 0.05908999964594841,
-      "ema50": 0.07884960827243827,
-      "ema200": 0.09990581368546007,
-      "ema50Distance": -25.059869109580333,
-      "ema200Distance": -40.85429319260111
+      "currentPrice": 0.06310000270605087,
+      "ema50": 0.07825469850507434,
+      "ema200": 0.09974833105775488,
+      "ema50Distance": -19.36586056623907,
+      "ema200Distance": -36.74079351812353
     },
     {
       "symbol": "BLUR-USD",
       "type": "crypto",
       "name": "Blur",
       "index": "CRYPTO",
-      "currentPrice": 0.0030769999139010906,
-      "ema50": 0.005538666821699088,
-      "ema200": 0.012643048065614376,
-      "ema50Distance": -44.44511625349647,
-      "ema200Distance": -75.66251509974333
-    },
-    {
-      "symbol": "RPL-USD",
-      "type": "crypto",
-      "name": "Rocket Pool",
-      "index": "CRYPTO",
-      "currentPrice": 1.094599962234497,
-      "ema50": 1.2405115077043847,
-      "ema200": 1.4928777105027224,
-      "ema50Distance": -11.76220813460269,
-      "ema200Distance": -26.678524668581627
+      "currentPrice": 0.0029329999815672636,
+      "ema50": 0.005436091592407842,
+      "ema200": 0.012561991380312379,
+      "ema50Distance": -46.04579537137395,
+      "ema200Distance": -76.6517911629523
     },
     {
       "symbol": "LDO-USD",
       "type": "crypto",
       "name": "Lido DAO",
       "index": "CRYPTO",
-      "currentPrice": 0.17997999489307404,
-      "ema50": 0.25457129562985065,
-      "ema200": 0.3185843918078433,
-      "ema50Distance": -29.3007507198428,
-      "ema200Distance": -43.506336304877614
+      "currentPrice": 0.18719999492168427,
+      "ema50": 0.2523803689200362,
+      "ema200": 0.3178185119022335,
+      "ema50Distance": -25.82624562966843,
+      "ema200Distance": -41.098460941988726
+    },
+    {
+      "symbol": "RPL-USD",
+      "type": "crypto",
+      "name": "Rocket Pool",
+      "index": "CRYPTO",
+      "currentPrice": 1.055299997329712,
+      "ema50": 1.2356881121723409,
+      "ema200": 1.4920743082292651,
+      "ema50Distance": -14.59819132883835,
+      "ema200Distance": -29.272959697154743
     }
   ]
 }
